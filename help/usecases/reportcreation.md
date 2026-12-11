@@ -35,11 +35,9 @@ topic_v2:
     internal-label: Customer experience
 source-git-commit: 0110d2606056220c4236fe2f0e3afbfc112746e7
 workflow-type: tm+mt
-source-wordcount: 1391
+source-wordcount: '1391'
 ht-degree: 0%
-
 ---
-
 # Creazione e modifica di report
 
 ![Banner dell&#39;eroe del caso di utilizzo](assets/UseCaseReportHero.jpg)
@@ -119,7 +117,7 @@ $ npm install --save @adobe/documentservices-pdftools-node-sdk
 
 Prima di iniziare, è necessario disporre di credenziali API, [libere da Adobe](https://opensource.adobe.com/pdftools-sdk-docs/release/latest/index.html#getcred). Usa il tuo account [!DNL Acrobat Services] [gratis per sei mesi, quindi paga in base al consumo](https://developer.adobe.com/document-services/pricing/main) a soli \$0,05 per ogni transazione documento.
 
-Scarica il file di archivio ed estrai il file JSON per le credenziali e la chiave privata. Nel progetto di esempio, il file viene inserito nella directory src.
+Scarica il file di archivio ed estrai il File JSON per le credenziali e la chiave privata. Nel progetto di esempio, il file viene inserito nella directory src.
 
 ![Schermata della directory src](assets/report_4.png)
 
